@@ -1,0 +1,27 @@
+/* Passo a passo de instalação no Safari (#94). */
+
+.passos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding-left: 22px;
+  color: var(--texto-suave);
+  line-height: 1.45;
+}
+
+.passos strong {
+  color: var(--texto);
+}
+
+.compartilhar {
+  display: inline-block;
+  margin: 0 2px 0 6px;
+  vertical-align: -3px;
+  color: var(--primaria);
+}
+
+.nota {
+  font-size: 0.875rem;
+  color: var(--texto-fraco);
+}

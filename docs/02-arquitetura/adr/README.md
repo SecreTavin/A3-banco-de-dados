@@ -38,6 +38,7 @@ Registro das decisões de arquitetura do Eu Duvido!. Uma decisão por arquivo, e
 | [0023](0023-cloudflare-como-reserva-da-vm.md) | Cloudflare do Mac do PO como reserva da VM | Aceita | 2026-11-26 |
 | [0024](0024-validador-google-simulado-para-testes.md) | Validador do Google simulado para os testes de ponta a ponta | Aceita | 2026-11-27 |
 | [0025](0025-vps-para-o-eu-duvido-publico.md) | VPS para o Eu Duvido! público (Hostinger KVM 2, a partir de dezembro de 2026) | Aceita | 2026-11-29 |
+| [0026](0026-app-instalavel-pwa-fora-das-lojas.md) | App instalável (PWA), fora das lojas | Aceita | 2026-11-29 |
 
 ## Status possíveis
 

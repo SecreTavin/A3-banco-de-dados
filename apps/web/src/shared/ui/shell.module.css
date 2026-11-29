@@ -88,12 +88,21 @@
 .acoes {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
   margin-left: auto;
+}
+
+/* Celular estreito com o "Instalar app" (#94): o "A+" é para projetor e sai,
+   para o nome da marca não ser cortado. */
+@media (max-width: 374px) {
+  .acoes:has(.instalar) .escala {
+    display: none;
+  }
 }
 
 .tema,
 .escala,
+.instalar,
 .sair {
   display: grid;
   place-items: center;
@@ -109,6 +118,7 @@
 
 .tema:hover,
 .escala:hover,
+.instalar:hover,
 .sair:hover {
   background: var(--superficie-alta);
   color: var(--texto);
@@ -514,6 +524,7 @@
   }
 
   .tema,
+  .instalar,
   .sair {
     width: 40px;
     height: 40px;

@@ -17,6 +17,7 @@ const CAMINHOS = {
   banco: 'M4 5c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3',
   info: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 16v-4M12 8h.01',
   filtro: 'M3 6h18M6 12h12M10 18h4',
+  baixar: 'M12 3v12M7 10l5 5 5-5M5 21h14',
 } as const
 
 export type NomeIcone = keyof typeof CAMINHOS

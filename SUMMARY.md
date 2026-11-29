@@ -62,6 +62,10 @@
     * [0020 - Demonstração pública na VM da Oracle](docs/02-arquitetura/adr/0020-demonstracao-publica-na-vm-oracle.md)
     * [0021 - Login exclusivo com Google](docs/02-arquitetura/adr/0021-login-exclusivo-google.md)
     * [0022 - Foto da prova no MinIO, pela API](docs/02-arquitetura/adr/0022-foto-da-prova-no-minio-pela-api.md)
+    * [0023 - Cloudflare do Mac do PO como reserva da VM](docs/02-arquitetura/adr/0023-cloudflare-como-reserva-da-vm.md)
+    * [0024 - Validador do Google simulado para os testes](docs/02-arquitetura/adr/0024-validador-google-simulado-para-testes.md)
+    * [0025 - VPS para o Eu Duvido! público](docs/02-arquitetura/adr/0025-vps-para-o-eu-duvido-publico.md)
+    * [0026 - App instalável (PWA), fora das lojas](docs/02-arquitetura/adr/0026-app-instalavel-pwa-fora-das-lojas.md)
 * [03 - Banco de Dados](docs/03-banco-de-dados/README.md)
   * [Modelagem](docs/03-banco-de-dados/modelagem/README.md)
     * [09 - Evolução da Modelagem](docs/03-banco-de-dados/modelagem/09-evolucao-modelagem.md)
@@ -162,6 +166,7 @@
     * [2026-11-27 - Banca Final marcada como entregue](docs/05-qualidade/registro-ia/2026-11-27-banca-final-entregue.md)
     * [2026-11-29 - Celular: a parte de enviar a prova não aparecia](docs/05-qualidade/registro-ia/2026-11-29-prova-no-celular.md)
     * [2026-11-29 - Escolha da VPS para o Eu Duvido! público](docs/05-qualidade/registro-ia/2026-11-29-escolha-da-vps.md)
+    * [2026-11-29 - App instalável (PWA), fora das lojas](docs/05-qualidade/registro-ia/2026-11-29-app-instalavel-pwa.md)
 
 ## Produto
 

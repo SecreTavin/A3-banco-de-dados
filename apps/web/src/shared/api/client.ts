@@ -102,6 +102,6 @@ export function rotaDeMidia(url: string): string | null {
 export function mensagemDeErro(falha: unknown): string {
   if (falha instanceof ApiError) return falha.message
   // fetch rejeita com TypeError quando não chega a falar com o servidor.
-  if (falha instanceof TypeError) return 'Não foi possível falar com o servidor. Verifique o console.'
+  if (falha instanceof TypeError) return 'Não foi possível falar com o servidor. Verifique sua internet.'
   return falha instanceof Error ? falha.message : 'Erro inesperado.'
 }

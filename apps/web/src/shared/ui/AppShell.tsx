@@ -1,5 +1,6 @@
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import type { Usuario } from '../api/tipos'
+import { BotaoInstalar } from '../pwa/BotaoInstalar'
 import { Avatar } from './Avatar'
 import { BotaoEscala } from './BotaoEscala'
 import { BotaoTema } from './BotaoTema'
@@ -75,6 +76,7 @@ export function AppShell({ usuario, abas, aoSair }: Props) {
         </nav>
 
         <div className={estilos.acoes}>
+          <BotaoInstalar forma="icone" />
           <BotaoEscala />
           <BotaoTema />
           <NavLink
