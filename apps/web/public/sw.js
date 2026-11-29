@@ -10,7 +10,8 @@
 // - /assets/ (JS, CSS e fontes com hash no nome) e /icones/: cache primeiro,
 //   porque o nome muda quando o conteúdo muda.
 
-const CACHE = 'euduvido-casca-v1'
+// Trocar o nome apaga o cache antigo na ativação.
+const CACHE = 'euduvido-casca-v2'
 const LIMITE_ARQUIVOS = 80
 
 self.addEventListener('install', (evento) => {
@@ -69,7 +70,10 @@ async function arquivoDoCache(pedido) {
   if (guardado) return guardado
 
   const resposta = await fetch(pedido)
-  if (resposta.ok) {
+  // Na reserva da Cloudflare, arquivo que não existe volta como o index (HTML)
+  // com status 200; guardá-lo no lugar de um JS quebraria o app.
+  const ehHtml = (resposta.headers.get('content-type') ?? '').includes('text/html')
+  if (resposta.ok && !ehHtml) {
     const copia = resposta.clone()
     caches.open(CACHE).then(async (cache) => {
       await cache.put(pedido, copia)

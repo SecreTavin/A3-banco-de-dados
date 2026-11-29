@@ -66,6 +66,12 @@ pediu uma análise da proposta de Expo feita por um dev do time.
   transparente na captura. A IA atribuiu isso ao desfoque da barra, mas a captura
   tinha pego o meio da animação. O diálogo continua no `body`, porque a barra é
   `sticky` com `z-index`, e o comentário no código foi corrigido.
+* **HTML guardado como JavaScript.** O primeiro service worker guardava qualquer
+  resposta 200 de `/assets/`. Na reserva da Cloudflare, um arquivo que não existe
+  volta como o `index.html` com status 200, e o teste no ar achou o HTML guardado
+  como `.js`. Num deploy com arquivos removidos, isso quebraria o app instalado. O
+  service worker passou a recusar HTML em `/assets/`, e o cache mudou de nome
+  (`v2`) para descartar o que já tinha sido guardado.
 * **Limite do navegador embutido.** O navegador embutido do app da Anthropic não
   registra service worker. O teste do service worker foi refeito no Chrome sem
   interface.
@@ -92,6 +98,10 @@ pediu uma análise da proposta de Expo feita por um dev do time.
 * **Não testado:** a instalação de verdade num Android, num iPhone e no computador,
   e o login com Google dentro do app instalado. Também não rodou o roteiro de tela,
   porque o Google Chrome não está instalado neste computador.
+
+* Publicado na reserva (`euduvido.secretavin.workers.dev`), com backup do banco
+  antes. Lá o Chrome também considera o site instalável, e o service worker fica
+  ativo.
 
 ## Decisão final
 
