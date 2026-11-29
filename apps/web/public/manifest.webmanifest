@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Eu Duvido!",
+  "short_name": "Eu Duvido!",
+  "description": "Desafios entre amigos, decididos pelo grupo e pagos em CP.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/desafios",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f2ea",
+  "theme_color": "#4433cc",
+  "categories": ["social", "games", "entertainment"],
+  "icons": [
+    { "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

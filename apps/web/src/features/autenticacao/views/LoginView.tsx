@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import type { RespostaEntrada } from '../../../shared/api/tipos'
 import { desenharBotaoGoogle } from '../../../shared/auth/google'
+import { BotaoInstalar } from '../../../shared/pwa/BotaoInstalar'
 import { Alerta, Avatar, Botao, Campo, Card, SpinnerCentral } from '../../../shared/ui'
 import { useCadastroCommand } from '../hooks/useCadastroCommand'
 import { useConfiguracaoAuthQuery } from '../hooks/useConfiguracaoAuthQuery'
@@ -140,6 +141,8 @@ export function LoginView() {
           <p className={estilos.rodape}>
             Sua identidade vem do Google: o Eu Duvido! não guarda senha.
           </p>
+
+          <BotaoInstalar forma="botao" />
         </div>
       </div>
     </div>
