@@ -37,6 +37,7 @@ Registro das decisões de arquitetura do Eu Duvido!. Uma decisão por arquivo, e
 | [0022](0022-foto-da-prova-no-minio-pela-api.md) | Foto da prova no MinIO, enviada e lida pela API | Aceita | 2026-11-20 |
 | [0023](0023-cloudflare-como-reserva-da-vm.md) | Cloudflare do Mac do PO como reserva da VM | Aceita | 2026-11-26 |
 | [0024](0024-validador-google-simulado-para-testes.md) | Validador do Google simulado para os testes de ponta a ponta | Aceita | 2026-11-27 |
+| [0025](0025-vps-para-o-eu-duvido-publico.md) | VPS para o Eu Duvido! público | Proposta | 2026-11-29 |
 
 ## Status possíveis
 
