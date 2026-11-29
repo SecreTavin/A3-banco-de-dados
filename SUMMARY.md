@@ -161,6 +161,7 @@
     * [2026-11-27 - Narração do vídeo "Demonstracao" no Eleven v4](docs/05-qualidade/registro-ia/2026-11-27-narracao-do-video-demonstracao-v4.md)
     * [2026-11-27 - Banca Final marcada como entregue](docs/05-qualidade/registro-ia/2026-11-27-banca-final-entregue.md)
     * [2026-11-29 - Celular: a parte de enviar a prova não aparecia](docs/05-qualidade/registro-ia/2026-11-29-prova-no-celular.md)
+    * [2026-11-29 - Escolha da VPS para o Eu Duvido! público](docs/05-qualidade/registro-ia/2026-11-29-escolha-da-vps.md)
 
 ## Produto
 

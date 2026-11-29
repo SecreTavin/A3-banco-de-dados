@@ -105,7 +105,7 @@ cada arquivo.
 
 ## Registros
 
-85 registros, em ordem cronológica.
+86 registros, em ordem cronológica.
 
 | Data | Alteração | Ferramenta | Responsável |
 | --- | --- | --- | --- |
@@ -194,6 +194,7 @@ cada arquivo.
 | 2026-11-27 | [Narração do vídeo "Demonstracao" no Eleven v4](registro-ia/2026-11-27-narracao-do-video-demonstracao-v4.md) | Claude Code (Sonnet 5.5), ElevenLabs Eleven v4 | Rafael Alves |
 | 2026-11-27 | [Banca Final marcada como entregue](registro-ia/2026-11-27-banca-final-entregue.md) | Claude Code (Sonnet 5.5) | Rafael Alves |
 | 2026-11-29 | [Celular: a parte de enviar a prova não aparecia](registro-ia/2026-11-29-prova-no-celular.md) | Claude Code (Opus 5.5) | Octávio Augusto Arruda dos Prazeres |
+| 2026-11-29 | [Escolha da VPS para o Eu Duvido! público](registro-ia/2026-11-29-escolha-da-vps.md) | Claude Code (Opus 5.5) | Octávio Augusto Arruda dos Prazeres |
 
 ## Consolidação final
 
