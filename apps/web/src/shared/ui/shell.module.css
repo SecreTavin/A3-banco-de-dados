@@ -5,6 +5,9 @@
 .app {
   display: flex;
   flex-direction: column;
+  /* 100vh antes: navegador sem dvh (iOS até 15.3, Chrome do Android antes do 108)
+     ignora a linha do dvh e, sem altura, a área de conteúdo não rolaria (#90). */
+  height: 100vh;
   height: 100dvh;
   overflow: hidden;
 }
@@ -356,6 +359,7 @@
     flex-direction: column;
     align-items: stretch;
     gap: 0;
+    height: 100vh;
     height: 100dvh;
     padding: 20px 16px 16px;
     border-bottom: none;

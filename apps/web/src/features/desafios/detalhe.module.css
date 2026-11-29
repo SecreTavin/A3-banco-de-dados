@@ -58,6 +58,12 @@
   min-width: 0;
 }
 
+/* No celular, quem tem algo a fazer na prova (enviar ou votar) a vê logo depois
+   do topo, e não no fim da página (#90). No computador, as colunas não mudam. */
+.acaoPrimeiro > .coluna:last-child {
+  order: -1;
+}
+
 /* ---------- confronto ---------- */
 
 .confronto {
@@ -633,6 +639,10 @@
 }
 
 @media (min-width: 1024px) {
+  .acaoPrimeiro > .coluna:last-child {
+    order: 0;
+  }
+
   .cabecalho {
     margin: 0 0 20px;
   }

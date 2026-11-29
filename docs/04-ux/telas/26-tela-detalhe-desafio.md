@@ -22,6 +22,7 @@ Visão completa de um desafio específica: participantes, evidências e resultad
 | Participantes com papel e escolha | Sim, em confronto: quem diz que cumpre contra quem diz que não, e quanto cada um ganha. Quem ainda não participa de desafio `ABERTA` escolhe o papel e clica em **Entrar como…** |
 | Evidências com status e votos | Sim, com quórum, prazo e os jurados. Desde 26/11/2026, cada voto aparece com o nome, **Vale** ou **Não vale** e a justificativa; o jurado que ainda não votou só vê depois do próprio voto (RN29, [#83](https://github.com/SecreTavin/A3-banco-de-dados/issues/83)) |
 | Votar | Desde 26/11/2026, o jurado que ainda não votou vota na própria tela do desafio, com a mesma confirmação da [Central de Votação](27-tela-central-votacao.md) |
+| Celular | Desde 29/11/2026, quem tem algo a fazer na prova (o desafiado enviar, o jurado votar) vê a coluna da prova logo depois da linha do tempo, e não no fim da página ([#90](https://github.com/SecreTavin/A3-banco-de-dados/issues/90)). No computador, as duas colunas não mudam |
 | Envio de evidência | Sim, pelo `DESAFIADO`: foto enviada do aparelho ([ADR 0022](../../02-arquitetura/adr/0022-foto-da-prova-no-minio-pela-api.md)) ou link. Vídeo não sobe pelo app ([19 - Limitações](../../06-encerramento/19-limitacoes-e-melhorias.md)) |
 | Cancelamento com motivo | Sim, no menu "⋯" com diálogo de confirmação, só para quem criou e enquanto não encerrado |
 

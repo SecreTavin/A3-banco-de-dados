@@ -101,6 +101,8 @@ export function DetalheDesafioView() {
     (desafio.status === 'EM_ANDAMENTO' || desafio.status === 'EM_VOTACAO') &&
     evidencias.length < MAXIMO_EVIDENCIAS &&
     !evidencias.some((evidencia) => evidencia.status === 'EM_VOTACAO')
+  const meuJurado = ultima?.jurados.find((jurado) => jurado.idUsuario === usuario?.idUsuario)
+  const devoVotar = ultima?.status === 'EM_VOTACAO' && meuJurado !== undefined && !meuJurado.votou
 
   const escolherPapel = (novo: PapelDesafio) => {
     setPapelDesafio(novo)
@@ -195,7 +197,11 @@ export function DetalheDesafioView() {
         </Alerta>
       )}
 
-      <div className={estilos.grade}>
+      <div
+        className={[estilos.grade, (podeEnviarEvidencia || devoVotar) && estilos.acaoPrimeiro]
+          .filter(Boolean)
+          .join(' ')}
+      >
         <div className={estilos.coluna}>
           <Confronto desafio={desafio} idUsuario={usuario?.idUsuario} />
 
@@ -283,14 +289,17 @@ export function DetalheDesafioView() {
               )}
             </>
           ) : (
-            <div className={estilos.semProva}>
-              <strong>Nenhuma prova ainda</strong>
-              <span>
-                {desafio.status === 'ABERTA'
-                  ? 'O desafiado envia a prova depois que o desafio começa.'
-                  : 'O desafiado ainda não mandou a prova.'}
-              </span>
-            </div>
+            // Para o próprio desafiado, o formulário logo abaixo já diz o que fazer (#90).
+            !podeEnviarEvidencia && (
+              <div className={estilos.semProva}>
+                <strong>Nenhuma prova ainda</strong>
+                <span>
+                  {desafio.status === 'ABERTA'
+                    ? 'O desafiado envia a prova depois que o desafio começa.'
+                    : 'O desafiado ainda não mandou a prova.'}
+                </span>
+              </div>
+            )
           )}
 
           {podeEnviarEvidencia && (

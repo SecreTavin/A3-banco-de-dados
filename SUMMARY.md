@@ -158,6 +158,9 @@
     * [2026-11-27 - Validador do Google simulado e os cinco cenários de login](docs/05-qualidade/registro-ia/2026-11-27-validador-google-simulado.md)
     * [2026-11-27 - Correção dos 10 defeitos achados pelo roteiro completo](docs/05-qualidade/registro-ia/2026-11-27-correcao-dos-defeitos-e2e.md)
     * [2026-11-27 - Deck da banca com a meta dos testes e2e e dados atualizados](docs/05-qualidade/registro-ia/2026-11-27-slide-do-goal-e2e.md)
+    * [2026-11-27 - Narração do vídeo "Demonstracao" no Eleven v4](docs/05-qualidade/registro-ia/2026-11-27-narracao-do-video-demonstracao-v4.md)
+    * [2026-11-27 - Banca Final marcada como entregue](docs/05-qualidade/registro-ia/2026-11-27-banca-final-entregue.md)
+    * [2026-11-29 - Celular: a parte de enviar a prova não aparecia](docs/05-qualidade/registro-ia/2026-11-29-prova-no-celular.md)
 
 ## Produto
 
