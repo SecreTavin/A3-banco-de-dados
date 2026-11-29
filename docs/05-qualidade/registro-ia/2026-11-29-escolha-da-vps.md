@@ -51,5 +51,9 @@ Encontrar uma VPS custo-benefício para hospedar o Eu Duvido! aberto ao público
 
 ## Decisão final
 
-ADR 0025 com status "Proposta". Ele passa a "Aceita" quando o PO contratar, e a
-migração segue em issues próprias.
+O PO aceitou a recomendação em 29/11/2026, com o pedido:
+
+> certo, documente que eu apartir do próximo mês irei adquirir a hostinger kvm 2
+
+O ADR 0025 passou a "Aceita", com a contratação da Hostinger KVM 2 a partir de
+dezembro de 2026. A migração segue em issues próprias.

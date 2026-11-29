@@ -1,6 +1,6 @@
 # 0025 - VPS para o Eu Duvido! público
 
-* **Status:** Proposta, à espera da contratação pelo PO
+* **Status:** Aceita em 29/11/2026. O PO contrata a Hostinger KVM 2 a partir de dezembro de 2026
 * **Data:** 2026-11-29
 * **Decisores:** Octávio Augusto Arruda dos Prazeres (Product Owner), com o time
 * **Issue:** [#92](https://github.com/SecreTavin/A3-banco-de-dados/issues/92)
@@ -45,9 +45,10 @@ em moeda estrangeira, a conversão usa US$ 1 = R$ 5,20 e € 1 = R$ 6,00, mais o
 | Hetzner CX23 / CAX11 | 2 vCPU, 4 GB, 40 GB | **Só Europa e EUA** | ~R$ 37 (€ 5,99 com IPv4) | Mais barato, mas longe do Brasil (150 a 200 ms), e a linha estava sem novas vendas em parte de 2026 |
 | Oracle Always Free (atual) | ARM, até 4 OCPU e 24 GB | São Paulo | R$ 0 | Recupera máquina ociosa e tem cota instável. Não serve para uso público |
 
-## Decisão proposta
+## Decisão
 
-**Contratar a Hostinger KVM 2 no datacenter de São Paulo.** É o melhor
+**Contratar a Hostinger KVM 2 no datacenter de São Paulo.** O PO decidiu em
+29/11/2026 e faz a contratação a partir de dezembro de 2026. É o melhor
 custo-benefício entre as opções no Brasil:
 
 * **Mais RAM pelo menor preço:** 8 GB, o dobro do pedido, para compilar a API no
